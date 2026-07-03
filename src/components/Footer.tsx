@@ -3,9 +3,9 @@ import { footerLinks } from "@/lib/constants";
 export function Footer() {
   return (
     <footer className="mt-8 border-t border-border/60 bg-background/72 backdrop-blur-xl">
-      <div className="mx-auto grid w-full max-w-7xl gap-8 px-4 py-12 sm:px-6 lg:grid-cols-[1fr_auto] lg:px-8">
+      <div className="section-shell grid gap-8 py-12 lg:grid-cols-[1fr_auto]">
         <div className="max-w-xl">
-          <p className="text-lg font-semibold tracking-tight text-foreground">VitalSense</p>
+          <p className="text-lg font-semibold tracking-[-0.04em] text-foreground">VitalSense</p>
           <p className="mt-3 max-w-lg text-sm leading-7 text-muted">
             A premium smart health tracker for modern living, built to make wellness easier to
             understand and act on every day.

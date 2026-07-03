@@ -75,14 +75,14 @@ export function LeadForm() {
   };
 
   return (
-    <section id="contact" className="mx-auto w-full max-w-7xl px-4 py-16 sm:px-6 lg:px-8 lg:py-24">
+    <section id="contact" className="section-shell section-stack">
       <div className="grid gap-5 xl:grid-cols-[1.02fr_0.98fr]">
         <Card className="overflow-hidden border border-border/60 p-6 sm:p-8 lg:p-10">
           <div className="max-w-2xl">
             <p className="text-[10px] font-semibold uppercase tracking-[0.34em] text-accent">
-              Lead capture
+              Lead Capture
             </p>
-            <h2 className="mt-3 text-3xl font-semibold tracking-tight text-foreground sm:text-4xl lg:text-5xl">
+            <h2 className="mt-3 text-[clamp(2.25rem,4vw,4rem)] font-semibold tracking-[-0.05em] text-foreground">
               Join the early access list for VitalSense.
             </h2>
             <p className="mt-4 max-w-xl text-base leading-7 text-muted sm:text-lg">
@@ -92,11 +92,7 @@ export function LeadForm() {
           </div>
 
           <div className="mt-8 grid gap-3 sm:grid-cols-3">
-            {[
-              "Clear validation",
-              "Webhook ready",
-              "Local fallback demo"
-            ].map((item) => (
+            {["Clear validation", "Webhook ready", "Local fallback demo"].map((item) => (
               <div
                 key={item}
                 className="rounded-[24px] border border-border/60 bg-background/80 px-4 py-4 text-sm font-medium text-foreground shadow-soft"
@@ -108,12 +104,7 @@ export function LeadForm() {
 
           <form onSubmit={handleSubmit} className="mt-8 grid gap-4">
             <div className="grid gap-4 md:grid-cols-2">
-              <Field
-                id="fullName"
-                label="Full name"
-                error={errors.fullName}
-                required
-              >
+              <Field id="fullName" label="Full name" error={errors.fullName} required>
                 <input
                   id="fullName"
                   value={values.fullName}
@@ -217,7 +208,7 @@ export function LeadForm() {
             <p className="text-[10px] font-semibold uppercase tracking-[0.34em] text-accent">
               Trust note
             </p>
-            <h3 className="mt-3 text-2xl font-semibold tracking-tight text-foreground">
+            <h3 className="mt-3 text-2xl font-semibold tracking-[-0.04em] text-foreground">
               Conversion-focused, but still respectful of the user.
             </h3>
             <p className="mt-3 text-sm leading-7 text-muted">

@@ -1,16 +1,18 @@
 export const navLinks = [
   { label: "Features", href: "#features" },
+  { label: "Insights", href: "#insights" },
   { label: "Experience", href: "#experience" },
   { label: "Specs", href: "#specs" },
   { label: "App", href: "#app" },
+  { label: "Proof", href: "#proof" },
   { label: "Contact", href: "#contact" }
 ] as const;
 
 export const heroMetrics = [
-  { label: "Heart Rate", value: "72 bpm", detail: "Steady resting trend" },
-  { label: "Sleep Score", value: "91", detail: "Deep sleep improved" },
-  { label: "Stress Level", value: "18%", detail: "Calm focus window" },
-  { label: "SpO2", value: "99%", detail: "Healthy oxygen balance" }
+  { label: "Heart Rate", value: "72 BPM", detail: "Resting trend is steady" },
+  { label: "Sleep Score", value: "91", detail: "Deep sleep improved this week" },
+  { label: "Stress Level", value: "Low", detail: "Focus window is holding" },
+  { label: "SpO2", value: "98%", detail: "Healthy oxygen balance" }
 ] as const;
 
 export const trustStats = [
@@ -91,9 +93,14 @@ export const experienceSteps = [
     description: "A calm pulse check and smart reminders help you reset before a long meeting runs hot."
   },
   {
+    period: "Training",
+    title: "See heart zones and activity progress in real time.",
+    description: "The dashboard keeps your effort visible so you can train with confidence."
+  },
+  {
     period: "Evening",
-    title: "Review your wellness summary.",
-    description: "See how activity, recovery, and oxygen trends shaped your day in one clean timeline."
+    title: "Receive AI recommendations for better recovery tomorrow.",
+    description: "Close the day with a cleaner summary of what to repeat and what to adjust."
   }
 ] as const;
 
@@ -139,7 +146,135 @@ export const chatbotMessages = [
 
 export const footerLinks = [
   { label: "Features", href: "#features" },
+  { label: "Insights", href: "#insights" },
   { label: "Specs", href: "#specs" },
   { label: "App", href: "#app" },
+  { label: "Proof", href: "#proof" },
   { label: "Contact", href: "#contact" }
+] as const;
+
+export const bentoCards = [
+  {
+    title: "Track signals in real time",
+    description: "Heart rate, sleep, stress, and activity stay legible through calm visual hierarchy.",
+    accent: "from-cyan-400 via-blue-500 to-sky-300",
+    chip: "Live",
+    graph: [35, 64, 52, 78, 56]
+  },
+  {
+    title: "Understand patterns, not just numbers",
+    description: "A weekly trend lens turns raw metrics into something the eye can actually parse.",
+    accent: "from-emerald-400 via-teal-300 to-cyan-300",
+    chip: "Trend",
+    graph: [52, 48, 66, 74, 88]
+  },
+  {
+    title: "Get AI-powered next steps",
+    description: "Small, timely nudges suggest recovery windows and training adjustments.",
+    accent: "from-blue-400 via-indigo-300 to-cyan-300",
+    chip: "AI",
+    graph: [24, 34, 46, 66, 76]
+  },
+  {
+    title: "Build habits through daily feedback",
+    description: "Motivation stays visible with quick wins instead of overwhelming reports.",
+    accent: "from-sky-400 via-cyan-300 to-emerald-300",
+    chip: "Habit",
+    graph: [66, 58, 72, 64, 82]
+  }
+] as const;
+
+export const dashboardTabs = [
+  {
+    id: "sleep",
+    label: "Sleep",
+    metric: "91",
+    metricLabel: "Sleep Score",
+    status: "Recovered",
+    insight: "Your deep sleep improved by 18% this week.",
+    chart: [42, 58, 74, 64, 82, 91]
+  },
+  {
+    id: "stress",
+    label: "Stress",
+    metric: "Low",
+    metricLabel: "Stress Level",
+    status: "Focused",
+    insight: "Your focus window is strongest between 9:30 and 11:00.",
+    chart: [32, 28, 22, 26, 18, 24]
+  },
+  {
+    id: "heart",
+    label: "Heart",
+    metric: "72 BPM",
+    metricLabel: "Heart Rate",
+    status: "Steady",
+    insight: "Resting trend is steady and healthy.",
+    chart: [48, 52, 50, 54, 51, 53]
+  },
+  {
+    id: "activity",
+    label: "Activity",
+    metric: "8,420",
+    metricLabel: "Steps",
+    status: "78% Goal",
+    insight: "You are 78% toward today's movement goal.",
+    chart: [26, 44, 58, 63, 69, 78]
+  }
+] as const;
+
+export const engineeringProofCards = [
+  {
+    title: "SEO-ready metadata",
+    description: "Title, description, Open Graph, and Twitter metadata are already wired for launch.",
+    mark: "01"
+  },
+  {
+    title: "Webhook-ready lead form",
+    description: "The form POSTs JSON when configured and gracefully simulates success without it.",
+    mark: "02"
+  },
+  {
+    title: "LocalStorage interactions",
+    description: "Favorite and recently viewed states persist locally for a more product-like feel.",
+    mark: "03"
+  },
+  {
+    title: "Dark mode support",
+    description: "Theme switching uses a persisted preference and is designed with contrast in mind.",
+    mark: "04"
+  },
+  {
+    title: "Responsive across devices",
+    description: "Layouts are tuned for 390px through desktop widths without horizontal overflow.",
+    mark: "05"
+  },
+  {
+    title: "Performance-conscious UI",
+    description: "The page stays lightweight with CSS motion, SVG visuals, and no heavy chart library.",
+    mark: "06"
+  }
+] as const;
+
+export const appPreviewCards = [
+  {
+    title: "Weekly report",
+    description: "See a calm summary of sleep, stress, and recovery trends.",
+    value: "92"
+  },
+  {
+    title: "AI recommendations",
+    description: "Next-step guidance adapts to your schedule and actual body signals.",
+    value: "3"
+  },
+  {
+    title: "Habit tracker",
+    description: "Daily streaks keep the experience motivating without becoming noisy.",
+    value: "4"
+  },
+  {
+    title: "Privacy-first data",
+    description: "Data stays legible, controlled, and clear about how it is used.",
+    value: "On"
+  }
 ] as const;

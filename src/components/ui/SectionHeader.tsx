@@ -23,10 +23,10 @@ export function SectionHeader({
         {eyebrow}
       </p>
       <div className="space-y-3">
-        <h2 className="text-3xl font-semibold tracking-tight text-foreground sm:text-4xl lg:text-5xl">
+        <h2 className="max-w-3xl text-[clamp(2rem,4vw,3.5rem)] font-semibold tracking-[-0.04em] text-foreground">
           {title}
         </h2>
-        <p className="max-w-2xl text-base leading-7 text-muted sm:text-lg lg:text-xl">
+        <p className="max-w-2xl text-base leading-7 text-muted sm:text-lg">
           {description}
         </p>
       </div>

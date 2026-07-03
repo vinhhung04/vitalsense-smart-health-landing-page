@@ -30,7 +30,9 @@ export function ProductActions() {
       if (previousView) {
         const diff = now - Number(previousView);
         const recentlyViewed = Number.isFinite(diff) && diff < 1000 * 60 * 60 * 24 * 30;
-        setViewLabel(recentlyViewed ? "Recently viewed in this browser" : "Freshly opened in this browser");
+        setViewLabel(
+          recentlyViewed ? "Recently viewed in this browser" : "Freshly opened in this browser"
+        );
       }
 
       storage.setItem(VIEWED_KEY, String(now));
@@ -55,7 +57,7 @@ export function ProductActions() {
         aria-pressed={favorite}
       >
         <span aria-hidden="true" className={favorite ? "text-amber-500" : "text-muted"}>
-          {favorite ? "★" : "☆"}
+          <StarIcon filled={favorite} />
         </span>
         {favorite ? "Saved locally" : "Save VitalSense"}
       </Button>
@@ -63,5 +65,17 @@ export function ProductActions() {
         {viewLabel}
       </div>
     </div>
+  );
+}
+
+function StarIcon({ filled }: { filled: boolean }) {
+  return filled ? (
+    <svg aria-hidden="true" viewBox="0 0 24 24" className="h-4 w-4 fill-current">
+      <path d="m12 2.5 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.6l-5.8 3 1.1-6.5L2.6 9.3l6.5-.9L12 2.5Z" />
+    </svg>
+  ) : (
+    <svg aria-hidden="true" viewBox="0 0 24 24" className="h-4 w-4 fill-none stroke-current stroke-2">
+      <path d="m12 2.5 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.6l-5.8 3 1.1-6.5L2.6 9.3l6.5-.9L12 2.5Z" />
+    </svg>
   );
 }

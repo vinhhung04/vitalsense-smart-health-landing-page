@@ -18,6 +18,7 @@ const config: Config = {
       },
       boxShadow: {
         glow: "0 24px 80px rgba(37, 99, 235, 0.18)",
+        glowStrong: "0 28px 100px rgba(34, 211, 238, 0.22)",
         soft: "0 24px 80px rgba(7, 17, 31, 0.12)"
       },
       backgroundImage: {
@@ -38,7 +39,8 @@ const config: Config = {
       },
       animation: {
         floaty: "floaty 6s ease-in-out infinite",
-        pulseGlow: "pulseGlow 4.5s ease-in-out infinite"
+        pulseGlow: "pulseGlow 4.5s ease-in-out infinite",
+        shimmer: "pulseGlow 7s ease-in-out infinite"
       }
     }
   },
